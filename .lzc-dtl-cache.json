@@ -1,0 +1,32 @@
+{
+  "name": "Gokapi",
+  "package": "xyz.mxue.gokapi",
+  "description": "Gokapi 是一款轻量级文件共享服务器，在下载一定数量或天数后会过期。",
+  "homepage": "https://github.com/Forceu/Gokapi",
+  "author": "Forceu",
+  "app_features": [],
+  "subdomain": "gokapi",
+  "version": "0.0.3",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "gokapi_53842_53842": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_f0rc3_gokapi_latest": {
+    "originalImage": "f0rc3/gokapi:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/f0rc3/gokapi:8491074e73af38d8",
+    "timestamp": "2025-03-08T12:57:11.654Z"
+  },
+  "gokapi_volume_/app/data_action": "emptyDir",
+  "gokapi_volume_/app/data_location": "app_data",
+  "gokapi_volume_/app/config_action": "emptyDir",
+  "gokapi_volume_/app/config_location": "app_data"
+}

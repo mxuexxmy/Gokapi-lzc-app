@@ -1,0 +1,9 @@
+services:
+  gokapi:
+    container_name: Gokapi
+    image: f0rc3/gokapi:latest
+    ports:
+      - 53842:53842
+    volumes:
+      - /volume1/docker/gokapi/data:/app/data
+      - /volume1/docker/gokapi/config:/app/config

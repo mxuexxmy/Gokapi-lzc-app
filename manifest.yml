@@ -1,0 +1,22 @@
+lzc-sdk-version: "0.1"
+name: Gokapi
+package: xyz.mxue.gokapi
+version: 0.0.3
+description: Gokapi 是一款轻量级文件共享服务器，在下载一定数量或天数后会过期。
+homepage: https://github.com/Forceu/Gokapi
+author: Forceu
+application:
+  subdomain: gokapi
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://gokapi.xyz.mxue.gokapi.lzcapp:53842/
+services:
+  gokapi:
+    image: registry.lazycat.cloud/mxuexxmy/f0rc3/gokapi:8491074e73af38d8
+    binds:
+      - /lzcapp/var/data:/app/data
+      - /lzcapp/var/config:/app/config
